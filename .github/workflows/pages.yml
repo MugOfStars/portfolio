@@ -24,7 +24,7 @@ jobs:
       - name: Verify demo assets and sample logic
         run: node --test tests/check.mjs
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
       - name: Deploy
