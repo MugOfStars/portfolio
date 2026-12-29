@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Roam · My travel map</title>
+  <link rel="stylesheet" href="./leaflet.css" /><link
+    rel="stylesheet"
+    href="./style.css"
+  />
+  <body><div class="demo-bar"><a href="../">Maya Swarup · Portfolio</a><span>Roam demo · Sample places only</span><button id="reset">Reset demo</button></div><main>
+    <aside>
+      <header>
+        <strong>✳ roam</strong><button id="phone" hidden>Pair phone</button
+        ><button id="backup">Export</button>
+      </header>
+      <h1>My places <small id="count"></small></h1>
+      <input
+        id="filter"
+        placeholder="Search places, cities and notes"
+        type="search"
+      />
+      <div id="tabs">
+        <button class="active">All</button><button>Want to go</button
+        ><button>Visited</button>
+      </div>
+      <div id="list"></div>
+      <footer>
+        <button id="manual">＋ Place</button
+        ><button class="primary" id="add">Import sample video</button>
+      </footer>
+    </aside>
+    <section id="map"></section>
+  </main>
+  <dialog id="modal">
+    <button id="close" aria-label="Close">×</button>
+    <article></article>
+  </dialog>
+  <script src="./leaflet.js"></script>
+  <script src="./fixtures.js"></script><script src="./app.js"></script>
+</body></html>
