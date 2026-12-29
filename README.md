@@ -35,7 +35,7 @@ All app and asset paths are relative, so project Pages URLs and future custom do
 
 ### Portfolio
 - Project case studies use the documented technical architecture of the original apps. The recipe project is listed as in development; there is no invented demo.
-- Contact links and downloadable résumé have intentionally not been included until their public-facing details and final file are confirmed.
+- The contact section links to email, LinkedIn, and a public résumé. Keep the personal phone number out of future PDF updates.
 
 ## Checks
 

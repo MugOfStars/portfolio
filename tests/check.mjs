@@ -11,7 +11,7 @@ test("portfolio and both demos have all local HTML assets",()=>{
  for(const file of ["index.html","roam/index.html","reel-studio/index.html"]){
    const source=read(file);
    for(const [,ref] of source.matchAll(/(?:src|href)="([^"]+)"/g)){
-      if(ref.startsWith("#")||/^https?:/.test(ref))continue;
+      if(ref.startsWith("#")||/^(?:https?|mailto|tel):/.test(ref))continue;
       const resolved=path.resolve(root,path.dirname(file),ref);
       assert.ok(fs.existsSync(resolved),file+": missing "+ref);
    }
